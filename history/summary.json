@@ -323,11 +323,11 @@
     "icon": "https://status.lexifina.com/lexifina-icon.png",
     "slug": "law-mcp-api",
     "status": "up",
-    "uptime": "70.29%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "31.11%",
-    "uptimeMonth": "70.29%",
-    "uptimeYear": "70.29%",
+    "uptime": "70.22%",
+    "uptimeDay": "98.06%",
+    "uptimeWeek": "31.00%",
+    "uptimeMonth": "70.22%",
+    "uptimeYear": "70.22%",
     "time": 1195,
     "timeDay": 636,
     "timeWeek": 1763,
@@ -346,7 +346,8 @@
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
-      "2026-11-24": 269
+      "2026-11-24": 269,
+      "2026-12-02": 28
     }
   }
 ]
