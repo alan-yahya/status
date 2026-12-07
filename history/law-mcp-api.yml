@@ -1,7 +1,7 @@
 url: https://global-law.lexifina.com/health
-status: up
-code: 200
-responseTime: 620
-lastUpdated: 2026-12-07T04:01:54.061Z
+status: down
+code: 503
+responseTime: 701
+lastUpdated: 2026-12-07T06:45:09.201Z
 startTime: 2026-11-09T10:55:50.776Z
 generator: Upptime <https://github.com/upptime/upptime>
