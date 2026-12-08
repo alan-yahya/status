@@ -324,17 +324,17 @@
     "url": "https://global-law.lexifina.com/health",
     "icon": "https://status.lexifina.com/lexifina-icon.png",
     "slug": "law-mcp-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "76.22%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.62%",
+    "uptimeDay": "99.71%",
+    "uptimeWeek": "99.59%",
     "uptimeMonth": "76.22%",
     "uptimeYear": "76.22%",
-    "time": 1305,
-    "timeDay": 1860,
-    "timeWeek": 1594,
-    "timeMonth": 1305,
-    "timeYear": 1305,
+    "time": 1297,
+    "timeDay": 1537,
+    "timeWeek": 1548,
+    "timeMonth": 1297,
+    "timeYear": 1297,
     "dailyMinutesDown": {
       "2026-11-10": 5,
       "2026-11-17": 5,
@@ -352,7 +352,7 @@
       "2026-12-02": 28,
       "2026-12-06": 4,
       "2026-12-07": 6,
-      "2026-12-08": 0
+      "2026-12-08": 4
     }
   }
 ]
