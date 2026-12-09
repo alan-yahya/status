@@ -12,7 +12,7 @@
     "uptimeYear": "95.44%",
     "time": 1201,
     "timeDay": 456,
-    "timeWeek": 776,
+    "timeWeek": 724,
     "timeMonth": 768,
     "timeYear": 1201,
     "dailyMinutesDown": {
@@ -37,7 +37,7 @@
     "uptimeYear": "95.44%",
     "time": 674,
     "timeDay": 268,
-    "timeWeek": 671,
+    "timeWeek": 645,
     "timeMonth": 674,
     "timeYear": 674,
     "dailyMinutesDown": {
@@ -61,7 +61,7 @@
     "uptimeYear": "99.99%",
     "time": 632,
     "timeDay": 243,
-    "timeWeek": 881,
+    "timeWeek": 876,
     "timeMonth": 657,
     "timeYear": 632,
     "dailyMinutesDown": {
@@ -81,7 +81,7 @@
     "uptimeYear": "98.37%",
     "time": 713,
     "timeDay": 496,
-    "timeWeek": 509,
+    "timeWeek": 475,
     "timeMonth": 576,
     "timeYear": 713,
     "dailyMinutesDown": {
@@ -102,7 +102,7 @@
     "uptimeYear": "95.41%",
     "time": 483,
     "timeDay": 527,
-    "timeWeek": 360,
+    "timeWeek": 359,
     "timeMonth": 471,
     "timeYear": 483,
     "dailyMinutesDown": {
@@ -126,7 +126,7 @@
     "uptimeYear": "95.42%",
     "time": 465,
     "timeDay": 249,
-    "timeWeek": 487,
+    "timeWeek": 498,
     "timeMonth": 487,
     "timeYear": 465,
     "dailyMinutesDown": {
@@ -150,7 +150,7 @@
     "uptimeYear": "99.99%",
     "time": 493,
     "timeDay": 524,
-    "timeWeek": 478,
+    "timeWeek": 430,
     "timeMonth": 479,
     "timeYear": 493,
     "dailyMinutesDown": {
@@ -171,7 +171,7 @@
     "uptimeYear": "100.00%",
     "time": 399,
     "timeDay": 246,
-    "timeWeek": 339,
+    "timeWeek": 342,
     "timeMonth": 407,
     "timeYear": 399,
     "dailyMinutesDown": {}
@@ -189,7 +189,7 @@
     "uptimeYear": "100.00%",
     "time": 668,
     "timeDay": 269,
-    "timeWeek": 481,
+    "timeWeek": 493,
     "timeMonth": 415,
     "timeYear": 668,
     "dailyMinutesDown": {
@@ -209,7 +209,7 @@
     "uptimeYear": "100.00%",
     "time": 408,
     "timeDay": 255,
-    "timeWeek": 407,
+    "timeWeek": 411,
     "timeMonth": 397,
     "timeYear": 408,
     "dailyMinutesDown": {}
@@ -227,7 +227,7 @@
     "uptimeYear": "95.43%",
     "time": 386,
     "timeDay": 554,
-    "timeWeek": 385,
+    "timeWeek": 392,
     "timeMonth": 375,
     "timeYear": 386,
     "dailyMinutesDown": {
@@ -251,7 +251,7 @@
     "uptimeYear": "95.43%",
     "time": 668,
     "timeDay": 233,
-    "timeWeek": 337,
+    "timeWeek": 338,
     "timeMonth": 790,
     "timeYear": 668,
     "dailyMinutesDown": {
@@ -276,7 +276,7 @@
     "uptimeYear": "100.00%",
     "time": 380,
     "timeDay": 546,
-    "timeWeek": 380,
+    "timeWeek": 333,
     "timeMonth": 389,
     "timeYear": 380,
     "dailyMinutesDown": {
@@ -296,7 +296,7 @@
     "uptimeYear": "100.00%",
     "time": 306,
     "timeDay": 227,
-    "timeWeek": 366,
+    "timeWeek": 335,
     "timeMonth": 313,
     "timeYear": 306,
     "dailyMinutesDown": {}
@@ -314,7 +314,7 @@
     "uptimeYear": "100.00%",
     "time": 336,
     "timeDay": 250,
-    "timeWeek": 263,
+    "timeWeek": 257,
     "timeMonth": 338,
     "timeYear": 336,
     "dailyMinutesDown": {}
@@ -324,17 +324,17 @@
     "url": "https://global-law.lexifina.com/health",
     "icon": "https://status.lexifina.com/lexifina-icon.png",
     "slug": "law-mcp-api",
-    "status": "degraded",
-    "uptime": "77.00%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.54%",
-    "uptimeMonth": "77.00%",
-    "uptimeYear": "77.00%",
-    "time": 1442,
-    "timeDay": 4284,
-    "timeWeek": 2111,
-    "timeMonth": 1450,
-    "timeYear": 1442,
+    "status": "up",
+    "uptime": "76.99%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "99.50%",
+    "uptimeMonth": "76.99%",
+    "uptimeYear": "76.99%",
+    "time": 1435,
+    "timeDay": 3681,
+    "timeWeek": 2114,
+    "timeMonth": 1443,
+    "timeYear": 1435,
     "dailyMinutesDown": {
       "2026-11-10": 5,
       "2026-11-17": 5,
@@ -353,7 +353,7 @@
       "2026-12-06": 4,
       "2026-12-07": 6,
       "2026-12-08": 4,
-      "2026-12-09": 4
+      "2026-12-09": 9
     }
   }
 ]
