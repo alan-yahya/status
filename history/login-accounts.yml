@@ -1,7 +1,7 @@
 url: https://app.lexifina.com/api/public-status/components/login-accounts
-status: down
-code: 503
-responseTime: 224
-lastUpdated: 2026-12-29T00:37:26.833Z
+status: up
+code: 200
+responseTime: 580
+lastUpdated: 2026-12-29T00:38:51.055Z
 startTime: 2026-09-04T16:37:53.465Z
 generator: Upptime <https://github.com/upptime/upptime>
